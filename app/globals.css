@@ -128,3 +128,69 @@
     @apply font-sans;
   }
 }
+
+/* React Bits - ShinyText animation */
+@keyframes shiny-text-sweep {
+  0% {
+    background-position: -100% 0;
+  }
+  40%,
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* React Bits - GradientText animation */
+@keyframes gradient-text-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Marquee Animations */
+@keyframes marquee-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes marquee-right {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, #eab308 30%, transparent);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, #eab308 50%, transparent);
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
